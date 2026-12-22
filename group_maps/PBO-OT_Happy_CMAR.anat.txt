@@ -1,0 +1,5 @@
+cluster 1/1 peak 4.2: 2 voxels (5%) covering 0% of not-labeled with center at (-48,-39,+54)
+cluster 1/1 peak 4.1: 10 voxels (25%) covering 3% of pSMG l (Supramarginal Gyrus, posterior division Left) with center at (-48,-42,+51)
+cluster 1/1 peak 3.9: 7 voxels (18%) covering 2% of SPL l (Superior Parietal Lobule Left) with center at (-42,-42,+54)
+cluster 1/1 peak 3.8: 19 voxels (48%) covering 7% of aSMG l (Supramarginal Gyrus, anterior division Left) with center at (-54,-33,+48)
+cluster 1/1 peak 3.1: 2 voxels (5%) covering 0% of PostCG l (Postcentral Gyrus Left) with center at (-51,-30,+48)

@@ -1,0 +1,18 @@
+panel,column,map,peak_mni,size_voxels,in_associations
+3a,Fearful_AmygdalaL,PBO-OT_Fearful_AmygdalaL,"15, 60, 21",62,yes
+3b,Fearful_SFAL_336018,PBO-OT_Fearful_SFAL,"-33, 60, 18",57,yes
+3c,Fearful_SFAL_483627,PBO-OT_Fearful_SFAL,"48, 36, 27",42,yes
+3d,Fearful_SFAL_397509,PBO-HC_Fearful_SFAL,"-39, -75, -9",64,yes
+3e,Fearful_LBAL_574239,PBO-HC_Fearful_LBAL,"57, -42, 39",73,yes
+3f,Fearful_SFAL_241260,PBO-OT_Fearful_SFAL,"-24, 12, 60",98,yes
+3g,Fearful_SFAL_542139,PBO-HC_Fearful_SFAL,"54, 21, 39",72,yes
+3h,FearfulNeutral_LBAR_Fearful,PBO-HC_FearfulNeutral_LBAR,"66, -30, 33",43,yes
+3h,FearfulNeutral_LBAR_Neutral,PBO-HC_FearfulNeutral_LBAR,"66, -30, 33",43,no
+3i,Fearful_LBAL_166027,PBO-OT_Fearful_LBAL,"18, 60, 27",49,no
+5a,Happy_AmygdalaL,PBO-HC_Happy_AmygdalaL,"-36, -87, -3",59,yes
+5b,Happy_LBAR,PBO-OT_Happy_LBAR,"-36, -96, -6",43,yes
+5c,Happy_SFAL,PBO-HC_Happy_SFAL,"-33, -87, -3",67,yes
+5d,Happy_CMAL,PBO-HC_Happy_CMAL,"-48, -84, 0",52,yes
+5e,Happy_CMAR,PBO-OT_Happy_CMAR,"-48, -39, 54",40,yes
+5f,HappyNeutral_CMAL_Happy,PBO-OT_HappyNeutral_CMAL,"-45, 24, 3",55,no
+5f,HappyNeutral_CMAL_Neutral,PBO-OT_HappyNeutral_CMAL,"-45, 24, 3",55,no

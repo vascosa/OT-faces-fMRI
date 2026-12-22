@@ -1,0 +1,3 @@
+cluster 1/1 peak 4.9: 46 voxels (78%) covering 8% of iLOC l (Lateral Occipital Cortex, inferior division Left) with center at (-42,-87,-3)
+cluster 1/1 peak 4.2: 10 voxels (17%) covering 1% of OP l (Occipital Pole Left) with center at (-36,-93,+0)
+cluster 1/1 peak 3.4: 3 voxels (5%) covering 0% of not-labeled with center at (-45,-90,-3)

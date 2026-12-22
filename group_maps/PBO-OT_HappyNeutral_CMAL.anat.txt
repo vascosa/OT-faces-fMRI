@@ -1,0 +1,7 @@
+cluster 1/1 peak 4.3: 5 voxels (9%) covering 3% of IFG tri l (Inferior Frontal Gyrus, pars triangularis Left) with center at (-48,+24,+3)
+cluster 1/1 peak 4.2: 23 voxels (42%) covering 23% of FO l (Frontal Operculum Cortex Left) with center at (-39,+21,+3)
+cluster 1/1 peak 4.2: 4 voxels (7%) covering 1% of FOrb l (Frontal Orbital Cortex Left) with center at (-36,+27,+0)
+cluster 1/1 peak 4.1: 5 voxels (9%) covering 0% of not-labeled with center at (-45,+9,+6)
+cluster 1/1 peak 3.7: 7 voxels (13%) covering 2% of IC l (Insular Cortex Left) with center at (-36,+18,+3)
+cluster 1/1 peak 3.3: 5 voxels (9%) covering 2% of CO l (Central Opercular Cortex Left) with center at (-45,+6,+6)
+cluster 1/1 peak 3.3: 6 voxels (11%) covering 3% of IFG oper l (Inferior Frontal Gyrus, pars opercularis Left) with center at (-51,+12,+3)

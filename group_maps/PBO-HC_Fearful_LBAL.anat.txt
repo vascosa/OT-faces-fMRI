@@ -1,0 +1,4 @@
+cluster 1/1 peak 5.4: 42 voxels (58%) covering 11% of pSMG r (Supramarginal Gyrus, posterior division Right) with center at (+60,-42,+39)
+cluster 1/1 peak 4.6: 25 voxels (34%) covering 6% of AG r (Angular Gyrus Right) with center at (+51,-48,+42)
+cluster 1/1 peak 3.5: 5 voxels (7%) covering 0% of not-labeled with center at (+66,-42,+42)
+cluster 1/1 peak 3.2: 1 voxels (1%) covering 0% of aSMG r (Supramarginal Gyrus, anterior division Right) with center at (+66,-33,+39)
